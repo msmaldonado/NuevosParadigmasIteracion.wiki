@@ -1,1 +1,2 @@
-Problemas frecuentes
+
+- Kinet:
